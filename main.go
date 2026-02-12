@@ -156,7 +156,7 @@ func runAndReport(c *cli.Context) error {
 func main() {
 	app := &cli.App{
 		Name:  "fioconfig",
-		Usage: "A daemon to handle configuration management for devices in a Foundries Factory",
+		Usage: "A daemon to handle configuration management for devices in a Factory",
 		Flags: []cli.Flag{
 			&cli.StringSliceFlag{
 				Name:    "config",
@@ -195,7 +195,7 @@ func main() {
 			},
 			{
 				Name:  "daemon",
-				Usage: "Run check-in's with the server in an endless loop",
+				Usage: "Run check-ins with the server in an endless loop",
 				Action: func(c *cli.Context) error {
 					return daemon(c)
 				},

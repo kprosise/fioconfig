@@ -23,7 +23,7 @@ done
 
 . /var/run/secrets/wireguard-server
 if [ "$enabled" = "0" ] ; then
-	echo "VPN access disabled for this factory"
+	echo "VPN access disabled for this Factory"
 	delete_vpn
 	exit 0
 fi
